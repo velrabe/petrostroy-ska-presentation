@@ -1,0 +1,6 @@
+.venv/
+extracted/
+preview/
+*.doc
+*.docx.pdf
+.DS_Store
